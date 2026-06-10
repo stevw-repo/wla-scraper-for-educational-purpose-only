@@ -1,0 +1,16 @@
+# Westlaw Asia scraper — Python dependencies.
+# Install with ./setup.sh on macOS/Linux or .\setup.ps1 on Windows.
+# Manual install:
+#   python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt
+#   .venv/bin/python -m playwright install chromium   # one-time browser download
+
+# Transport / SPA rendering (a real browser carries the OnePass/SAML session)
+playwright==1.60.0
+
+# HTML parsing & Markdown conversion (parser tuned against these versions)
+beautifulsoup4==4.14.3
+lxml==6.0.2
+markdownify==1.2.2
+
+# --- dev / tests (optional; the offline tests also run with plain `python`) ---
+pytest>=8.0
